@@ -1,0 +1,23 @@
+# Eclipse IDE
+.metadata/
+.settings/
+.classpath
+.project
+*.launch
+bin/
+
+# Maven & Gradle
+target/
+.gradle/
+build/
+
+# Compiled & Log Files
+*.class
+*.log
+*.jar
+*.war
+
+# OS Files
+Thumbs.db
+Desktop.ini
+.DS_Store
